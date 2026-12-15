@@ -1,0 +1,11 @@
+{
+  "bounty": "u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c",
+  "bounty_url": "https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c",
+  "repo": "https://github.com/dindyam/makefun-bitcoin-next-friday-20261215",
+  "entry_file": "main.py",
+  "command": "python3 main.py",
+  "output": "$47,400 - Friday's $51,000 options max pain should pull BTC up from $45,513, but Dec 14's $135.1M spot-ETF outflow should cap the pin well below it.",
+  "transcript_files": ["transcript.md"],
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai"
+}
